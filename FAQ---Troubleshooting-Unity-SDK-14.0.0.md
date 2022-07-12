@@ -51,7 +51,7 @@ A clean way to resolve this if you are not building for windows platform, is to 
 
 ![Screenshot 2022-07-12 at 9 37 12 AM](https://user-images.githubusercontent.com/31426047/178423603-8ecbde61-d642-4a41-95d6-9e13f7c3fd03.png)
 
-### Issue 4: New Input System (Unknown issue in UnitySDK v14)
+### Issue 4: New Input System (Known issue in UnitySDK v14)
 
 Error in Unity console log:
 `InvalidOperationException: You are trying to read Input using the UnityEngine.Input class, but you have switched active Input handling to Input System package in Player Settings. UnityEngine.EventSystems.BaseInput.GetButtonDown (System.String buttonName) (at [...]/Runtime/EventSystem/InputModules/BaseInput.cs:126) UnityEngine.EventSystems.StandaloneInputModule.ShouldActivateModule () (at [...]/Runtime/EventSystem/InputModules/StandaloneInputModule.cs:229) UnityEngine.EventSystems.EventSystem.Update () (at [...]/Runtime/EventSystem/EventSystem.cs:358)`
